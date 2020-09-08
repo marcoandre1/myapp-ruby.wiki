@@ -88,7 +88,6 @@ bind-address            = 127.0.0.1
 - Go back to `/etc/my.cnf` and remove/comment skip-grant-tables
 - Restart Mysql
 - Now you will be able to login with the new password mysql -u root -p
-```
 
 ## Final Steps
 - I had to change my username/password, in the config/database.yml. To do this, I opened the project with vscode, because the project was at `C:\Code\myapp`:
@@ -101,9 +100,7 @@ default: &default
   password: test
   host: localhost
 ```
-
-Finally, I was able to run the project again (from Ubuntu):
-
+- Finally, I was able to run the project again (from Ubuntu):
 ```
 cd /mnt/c/myapp
 rails server
