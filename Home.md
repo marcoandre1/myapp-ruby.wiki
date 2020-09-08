@@ -36,7 +36,12 @@ cat ~/.ssh/id_rsa.pub > /mnt/c/code/id_rsa.pub
 I was able to copy/paste to Github easily after that.
 
 ## Installing Rails
-No problem with this step!
+I had no problem with this step but it's worth mentionning that I wanted to update `myapp`. I had some issues because it doesn't seem to be a straightforward process. I deleted the `.ruby-version` file in the project and the `Gemfile.lock` file. Then, I manually changed the ruby version on the `Gemfile` file. Finally, I ran the following commands:
+```
+rake rails:update
+```
+- You might need to run other commands like `bundle install`, `bundle update`, `gem install bundler` (I don't remember very well what I did here, sorry).
+- For more info, see [Upgrading Ruby on Rails](https://edgeguides.rubyonrails.org/upgrading_ruby_on_rails.html)
 
 ## Setting Up MySQL
 This was the hardest part... I tried to run `myapp` from tipping `rails server` but it didn't work. Some kind of connection error to database prevented me from obtaining the nice looking ruby on rails start page at localhost:3000.
