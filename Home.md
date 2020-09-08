@@ -112,4 +112,7 @@ rails server
 ```
 - You can now visit http://localhost:3000 to view your new website!
 
+## Shutdown
+You can shutdown you `wsl` by simply tipping `exit` and enter!
+
 
