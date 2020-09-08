@@ -10,6 +10,7 @@ I didn't run the project for over a year or so. I had a lot of complications and
 I was able to start my Ubuntu machine with no problem. Be sure to keep your password!
 
 ## Installing Ruby
+> Note: I might have started by deleting the `.rbenv` file/folder because I wanted to be sure to update with no errors: `rm -rf .RBENV` (or something similar.
 I had to install Ruby all over again. I followed the tutorial and everything went smooth. Except for one thing. I have a special **zsh** setup and I had to do the same for `.zshrc` instead of `.bashrc` because it wouldn't recogize the `rbenv` command:
 ```console
 cd
@@ -100,7 +101,9 @@ default: &default
   password: test
   host: localhost
 ```
+
 Finally, I was able to run the project again (from Ubuntu):
+
 ```
 cd /mnt/c/myapp
 rails server
