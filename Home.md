@@ -29,7 +29,7 @@ ruby -v
 ```
 
 ## Configuring Git
-I had to configure GIT all over again. Actually, I am not sure, if I had previously done this step because I did't notice any SSH key related to my Ubuntu machine on Github. Everything went well, except for the fact that the generated key is ridiculously long and I didn't want to write it down... After some search I figure I could copy it to a file available in my Windows machine. I did the following command:
+I had to configure GIT all over again. Actually, I am not sure, if I had previously done this step because I did't notice any SSH key related to my Ubuntu machine on Github. Everything went well, except for the fact that the generated key is ridiculously long and I didn't want to write it down... After some search, I figure I could copy it to a file available in my Windows machine using [9. Use Standard Output with Redirection Operator](https://www.tecmint.com/13-basic-cat-command-examples-in-linux/). I did the following command:
 ```console
 cat ~/.ssh/id_rsa.pub > /mnt/c/code/id_rsa.pub
 ```
