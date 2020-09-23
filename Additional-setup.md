@@ -18,9 +18,13 @@ echo $ZSH_THEME
 
 **Themes may not be compatible with the windows terminal fonts. You should really try Bash(Ubuntu)/Zsh in Cmder!**
 
+> However, if you want to try themes on the normal terminal, you will have to install new **fonts**. This can be done by [installing powerline fonts](https://gist.github.com/jchandra74/5b0c94385175c7a8d1cb39bc5157365e#install-powerline-fonts).
+> Additionally, you can take a look at this [resolved issue](https://github.com/ohmyzsh/ohmyzsh/issues/5444) on GitHub.
+> In my case, using the [agnoster](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes#agnoster) theme with **Anonymice Powerline** font did the job!
+
 ## Set up Bash(Ubuntu) in Cmder :fire: :fireworks:
 
-> NOTICE: You can find the original steps at [hirenchauhan2/bash-zsh-on-windows-cmder](https://github.com/hirenchauhan2/bash-zsh-on-windows-cmder)
+> **NOTICE: You can find the original steps at [hirenchauhan2/bash-zsh-on-windows-cmder](https://github.com/hirenchauhan2/bash-zsh-on-windows-cmder)**
 
 If you haven't installed bash on your **Windows 10**, then :point_right: [Follow this tutorial](http://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/)
 
